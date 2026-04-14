@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Ma Boutique</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f8;
+color:#333;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+
+.hero button{
+background:#2563eb;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.product{
+background:white;
+padding:25px;
+width:260px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.product h3{
+margin-top:0;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+margin:10px 0;
+}
+
+.buy{
+background:#16a34a;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.section{
+padding:50px 20px;
+text-align:center;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Ma Boutique</h1>
+<p>Produits rapides et fiables</p>
+</header>
+
+<div class="hero">
+<h2>Bienvenue sur la boutique</h2>
+<p>Découvrez nos produits disponibles immédiatement.</p>
+<button onclick="document.getElementById('produits').scrollIntoView()">Voir les produits</button>
+</div>
+
+<div class="products" id="produits">
+
+<div class="product">
+<h3>Produit Premium</h3>
+<p>Produit simple et rapide à utiliser.</p>
+<div class="price">9,99€</div>
+<a href="https://paypal.me/" target="_blank">
+<button class="buy">Acheter</button>
+</a>
+</div>
+
+<div class="product">
+<h3>Pack Premium</h3>
+<p>Version améliorée avec plus d’avantages.</p>
+<div class="price">19,99€</div>
+<a href="https://paypal.me/" target="_blank">
+<button class="buy">Acheter</button>
+</a>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Avis des clients</h2>
+<p>⭐⭐⭐⭐⭐ Service rapide et efficace</p>
+<p>⭐⭐⭐⭐⭐ Très satisfait</p>
+</div>
+
+<div class="section">
+<h2>Contact</h2>
+<p>Email : contact@boutique.com</p>
+<p>Discord : ton serveur</p>
+</div>
+
+<footer>
+© 2026 Ma Boutique
+</footer>
+
+</body>
+</html>
